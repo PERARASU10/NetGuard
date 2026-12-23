@@ -5,7 +5,7 @@ __pycache__/
 
 # PyInstaller / Build outputs
 build/
-dist/
+# dist/ (dist tracked as requested)
 *.manifest
 *.spec.bak
 
